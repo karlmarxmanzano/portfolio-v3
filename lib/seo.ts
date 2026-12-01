@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/lib/data";
+import { site } from "@/constants/site";
 
 export const siteTitle = `${site.name} · ${site.role}`;
 export const siteDescription =

@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
-import { hero, site } from "@/lib/data";
+import { hero } from "@/constants/home";
+import { site } from "@/constants/site";
 
 export const alt = `${site.name}, ${site.role}`;
 export const size = { width: 1200, height: 630 };

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { site } from "@/lib/data";
+import { site } from "@/constants/site";
 
 const siteUrl = site.url;
 

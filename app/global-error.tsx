@@ -1,8 +1,8 @@
 "use client";
 
 import "./globals.css";
-import Provider from "@/provider/provider";
-import ErrorPage from "./error";
+import Providers from "./providers";
+import ErrorPage from "@/features/error/components/error-page";
 
 interface Props {
   error: Error & { digest?: string };
@@ -17,11 +17,11 @@ const GlobalError = ({ error, reset }: Props) => {
         <meta name="robots" content="noindex" />
       </head>
       <body>
-        <Provider>
+        <Providers>
           <main id="main">
             <ErrorPage error={error} reset={reset} />
           </main>
-        </Provider>
+        </Providers>
       </body>
     </html>
   );

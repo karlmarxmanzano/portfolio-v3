@@ -1,9 +1,7 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
-import AppHeader from "@/components/layout/AppHeader";
-import AppFooter from "@/components/layout/AppFooter";
-import Provider from "@/provider/provider";
-import { site } from "@/lib/data";
+import Providers from "./providers";
+import { site } from "@/constants/site";
 import { pageMetadata, siteDescription, siteTitle } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -40,12 +38,7 @@ const RootLayout = ({
   return (
     <html lang="en" suppressHydrationWarning>
       <body>
-        <Provider>
-          <AppHeader />
-          {/* <a className="skip-link" href="#main">Skip to content</a> */}
-          <main id="main">{children}</main>
-          <AppFooter />
-        </Provider>
+        <Providers>{children}</Providers>
       </body>
     </html>
   )
