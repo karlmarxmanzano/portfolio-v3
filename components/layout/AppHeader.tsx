@@ -14,7 +14,7 @@ const AppHeader = () => {
 
   const nav = [
     { label: "Work", href: "/#work", cls: "" },
-    { label: "Experience", href: home ? "#experience" : "/experience/", cls: "max-[480px]:hidden", current: onExperience },
+    { label: "Experience", href: home ? "#experience" : "/experience", cls: "max-[480px]:hidden", current: onExperience },
     { label: "Stack", href: "/#stack", cls: "max-[680px]:hidden" },
     { label: "Contact", href: "/#contact", cls: "" },
   ];

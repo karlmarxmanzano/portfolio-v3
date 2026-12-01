@@ -9,7 +9,7 @@ const ExperienceSection = () => {
       <SectionHeader>
         <SectionTitle>Experience</SectionTitle>
         <SectionAction>
-          <ArrowLink href="/experience/" className="-my-3.5 text-muted-foreground max-[680px]:-mb-3.5 max-[680px]:-mt-2">
+          <ArrowLink href="/experience" className="-my-3.5 text-muted-foreground max-[680px]:-mb-3.5 max-[680px]:-mt-2">
             Full history
           </ArrowLink>
         </SectionAction>
