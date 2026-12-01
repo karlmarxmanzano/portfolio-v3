@@ -1,0 +1,104 @@
+{
+ "buildovate": {
+  "lead": "A construction CRM that had been in development for two years without launching. I led the backend team that got it to launch in 8 months.",
+  "facts": [
+   {
+    "label": "Role",
+    "value": "Lead Full-Stack Developer"
+   },
+   {
+    "label": "Result",
+    "value": "Launched in 8 months"
+   },
+   {
+    "label": "Impact",
+    "value": "First paying subscriber, after a 2-year stall"
+   },
+   {
+    "label": "Scale",
+    "value": "Led 4 backend developers"
+   }
+  ],
+  "problem": [
+   "Buildovate puts leads, estimates, project costs and payments for construction companies in one app. When I joined, it had been in development for two years and still hadn't launched.",
+   "New features kept being added without coding standards or a clear architecture, so every change broke something else. Even small changes were slow.",
+   "On the backend, API responses had no consistent format, middleware wasn't set up properly, and rate limiting was barely used.",
+   "The Nuxt frontend had its own problems: props and events passed down through layers of components, state handled inconsistently, and the same API calls made over and over, which slowed the site down."
+  ],
+  "did": [
+   "Led a backend team of four working on the platform's Laravel microservices.",
+   "Applied Domain-Driven Design inside each service, so a change in costing no longer broke leads or payments.",
+   "Set backend standards: one response format for every API, properly layered middleware, and rate limiting.",
+   "Set up the Nuxt frontend's skeleton and coding patterns early on, so the frontend started from a consistent base.",
+   "Built the core features: lead and customer capture, prospect management, project tracking and job costing, KPI dashboards, reporting, notifications and IFTTT-style automation.",
+   "Built the RESTful APIs used by both the web app and the mobile app.",
+   "Integrated Stripe and Plaid for payments, Google sign-in and Gmail, and Meta's APIs for a shared inbox (Facebook, Instagram and WhatsApp replies from one place) and posting to several platforms at once."
+  ],
+  "result": "We launched in 8 months and signed the first paying subscriber. To get there, we listed the features customers would pay for and built only those for launch. Everything else went on a list for later releases. The first version was narrower than the original plan, but it could earn money from day one.",
+  "stack": [
+   "Laravel",
+   "PHP",
+   "Microservices",
+   "Domain-Driven Design",
+   "REST API",
+   "Nuxt.js",
+   "Vue",
+   "Stripe",
+   "Plaid",
+   "Google SSO",
+   "Gmail API",
+   "Meta APIs"
+  ],
+  "screenshotHint": "Screenshot: KPI dashboard, project view or the shared inbox",
+  "metaTitle": "Buildovate case study | Karl Marx Manzano",
+  "metaDescription": "How Karl Marx Manzano led the backend team that took Buildovate, a construction CRM stalled for 2 years, to launch in 8 months with Laravel microservices, Domain-Driven Design and Nuxt.js."
+ },
+ "localmicrosites": {
+  "lead": "An SEO site generator whose owner was building and uploading every client site by hand. I rebuilt it so a site is generated and deployed in one click.",
+  "facts": [
+   {
+    "label": "Role",
+    "value": "Full-Stack Developer"
+   },
+   {
+    "label": "Result",
+    "value": "One-click site generation and deployment"
+   },
+   {
+    "label": "Impact",
+    "value": "No more manual site builds or uploads"
+   },
+   {
+    "label": "Scale",
+    "value": "30+ client sites"
+   }
+  ],
+  "problem": [
+   "For each new client, the owner filled a category template with the business's details, swapped in the images and SEO tags, and uploaded the files to SiteGround himself. His SEO team wrote the content, but every site was still assembled and deployed by hand.",
+   "A previous developer had started a platform but left before building the automated deployment, which was the part that would actually save the owner time."
+  ],
+  "did": [
+   "Rebuilt the platform as a CMS with Laravel, Filament, Livewire and Alpine.js, with one profile per business holding its details and SEO content.",
+   "Added a code editor for templates. Templates use <code>{{mapping}}</code> placeholders that are replaced with each business's data when its site is generated.",
+   "Made generation one click: pick a template, generate the HTML, and it uploads to that business's server over SFTP.",
+   "Generated the SEO markup from the business profile: LocalBusiness and WebPage schema (with opening hours, page type and price range), meta tags, Open Graph and Twitter cards.",
+   "Wrote a Laravel package that detects bots. Search engines get the generated, SEO-focused HTML, and people get a modern version of the page.",
+   "Ran the main platform in Docker on DigitalOcean and handled deployment and configuration for 30+ client sites on SiteGround."
+  ],
+  "result": "The platform generated and deployed 30+ sites for local businesses. Building a site went from a manual job to a single click, and the owner could add a template for a new business category without needing a developer.",
+  "stack": [
+   "Laravel",
+   "Filament",
+   "Livewire",
+   "Alpine.js",
+   "Schema.org",
+   "SFTP",
+   "Docker",
+   "DigitalOcean",
+   "SiteGround"
+  ],
+  "screenshotHint": "Screenshot: the template editor, a business profile or a generated site",
+  "metaTitle": "Localmicrosites case study | Karl Marx Manzano",
+  "metaDescription": "How Karl Marx Manzano rebuilt Localmicrosites as a Laravel CMS that generated SEO-ready sites from templates and deployed them over SFTP in one click, for 30+ local businesses."
+ }
+}

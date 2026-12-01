@@ -1,0 +1,210 @@
+[
+ {
+  "title": "Current",
+  "intro": null,
+  "roles": [
+   {
+    "title": "Senior Vue Developer · EtonHouse International School",
+    "meta": "Singapore · Remote · June 2025 – Present · Project details under NDA",
+    "caseStudy": null,
+    "bullets": [
+     "Migrated a large production web application from Vue 2 to Vue 3.",
+     "Maintain and optimize both the Vue 2 and Vue 3 versions of the application.",
+     "Refactored and optimized 3 Laravel microservices for data processing and payments using clean architecture.",
+     "Support the .NET Core web service and .NET EF Core API behind the web application and its mobile app.",
+     "Manage the DigitalOcean server hosting the microservices.",
+     "Manage database updates on SQL Server."
+    ],
+    "tags": [
+     "Vue 3",
+     "Vue 2",
+     "Laravel",
+     ".NET Core",
+     "EF Core",
+     "SQL Server",
+     "DigitalOcean"
+    ]
+   }
+  ],
+  "education": null
+ },
+ {
+  "title": "Independent contractor",
+  "intro": "Remote · March 2020 – Present|Contract work for SaaS companies and agencies. Some of these overlap because they were part-time.",
+  "roles": [
+   {
+    "title": "Full-Stack Developer · AI features for clients under NDA",
+    "meta": "Remote · Client names withheld",
+    "caseStudy": null,
+    "bullets": [
+     "Built an AI incident-to-ticket pipeline that turns Sentry alerts into written, categorized and estimated tickets with code-fix suggestions drawn from the repository.",
+     "Built an AI website generator that produces a complete one-page HTML site from design inspiration, content and a color palette.",
+     "Built AI personalization for a booking platform that categorizes user accounts and ranks nearby slots and events in their category first, while keeping other categories visible."
+    ],
+    "tags": [
+     "Laravel",
+     "OpenAI API",
+     "Anthropic Claude API",
+     "Google Gemini API",
+     "Laravel AI SDK",
+     "Sentry"
+    ]
+   },
+   {
+    "title": "Lead Full-Stack Developer · Buildovate",
+    "meta": "United States · Remote · March 2024 – March 2025",
+    "caseStudy": "/case-study/buildovate",
+    "bullets": [
+     "Led a 4-person backend team that launched Buildovate, a construction CRM stalled for 2 years, within 8 months and signed its first paying subscriber.",
+     "Applied Domain-Driven Design inside each Laravel microservice.",
+     "Set backend standards (uniform API responses, properly layered middleware, rate limiting), fixing a codebase where every change introduced new bugs.",
+     "Built lead and customer capture, prospect management, project tracking and costing, KPI dashboards, reporting, notifications and IFTTT automation.",
+     "Built RESTful APIs serving the Nuxt.js web app and a mobile app.",
+     "Set up the Nuxt.js frontend’s skeleton and coding patterns, replacing prop and emit drilling, improper state management and redundant API calls.",
+     "Integrated Stripe and Plaid payments, Google SSO and Gmail, and Meta APIs for a unified Facebook, Instagram and WhatsApp inbox with one-click posting."
+    ],
+    "tags": [
+     "Laravel",
+     "Microservices",
+     "DDD",
+     "Nuxt.js",
+     "Stripe",
+     "Plaid",
+     "Google SSO",
+     "Meta APIs"
+    ]
+   },
+   {
+    "title": "Full-Stack Developer · Localmicrosites",
+    "meta": "Australia · Remote · Part-time (15–20 hrs/week) · October 2024 – June 2025",
+    "caseStudy": "/case-study/localmicrosites",
+    "bullets": [
+     "Rebuilt the platform as a Laravel, Filament, Livewire and Alpine.js CMS that generated 30+ SEO-optimized local business sites.",
+     "Replaced manual site building with one-click generation from category templates, using {{mapping}} placeholders filled from each business profile.",
+     "Automated deployment: each generated site is uploaded to the business’s server over SFTP.",
+     "Automated structured data for every site: LocalBusiness and WebPage schema with opening hours, page type and price range, plus meta tags, Open Graph and Twitter cards.",
+     "Built a Laravel bot-detection package for dynamic rendering: bots get the SEO-focused HTML, visitors get a modern version.",
+     "Containerized the main platform with Docker on DigitalOcean.",
+     "Managed deployment and configuration for 30+ sites on SiteGround."
+    ],
+    "tags": [
+     "Laravel",
+     "Filament",
+     "Livewire",
+     "Alpine.js",
+     "Schema.org",
+     "SFTP",
+     "Docker",
+     "SiteGround"
+    ]
+   },
+   {
+    "title": "Full-Stack Developer · Winterwind Inc.",
+    "meta": "Canada · Remote · May 2021 – January 2022",
+    "caseStudy": null,
+    "bullets": [
+     "Built and maintained 2 multi-tenant and 5+ SaaS applications with Laravel, Vue.js, MySQL and TailwindCSS, using the repository pattern.",
+     "Designed RESTful APIs serving a mobile app and web frontends.",
+     "Managed AWS infrastructure, deployment and DevOps.",
+     "Served as the main technical contact for multiple clients.",
+     "Mentored developers on code quality and delivery."
+    ],
+    "tags": [
+     "Laravel",
+     "Vue.js",
+     "MySQL",
+     "TailwindCSS",
+     "AWS"
+    ]
+   },
+   {
+    "title": "Integration and Back-End Developer · NRBY",
+    "meta": "United States · Remote · October 2021 – December 2021",
+    "caseStudy": null,
+    "bullets": [
+     "Built a CLI-based Laravel integration that polls 5 third-party systems on a configurable schedule to extract key metrics.",
+     "Owned testing of the integration.",
+     "Handled its deployment and ongoing monitoring."
+    ],
+    "tags": [
+     "Laravel",
+     "CLI",
+     "API integrations"
+    ]
+   },
+   {
+    "title": "Software Developer Consultant · Xiklab Digital",
+    "meta": "Philippines · May 2020 – September 2021",
+    "caseStudy": null,
+    "bullets": [
+     "Built custom OctoberCMS themes and responsive interfaces (SASS, Bootstrap) for 3 clients.",
+     "Maintained Laravel, OctoberCMS and CodeIgniter projects.",
+     "Handled on-page SEO for client sites."
+    ],
+    "tags": [
+     "Laravel",
+     "OctoberCMS",
+     "CodeIgniter",
+     "MySQL"
+    ]
+   },
+   {
+    "title": "Full-Stack Developer · Perfect Cleaning Ltd.",
+    "meta": "United Kingdom · Remote · April 2020 – May 2021",
+    "caseStudy": null,
+    "bullets": [
+     "Upgraded 6 production PHP websites to PHP 7.",
+     "Kept the websites secure and optimized.",
+     "Managed their cPanel servers and databases."
+    ],
+    "tags": [
+     "PHP",
+     "cPanel"
+    ]
+   },
+   {
+    "title": "Full-Stack Developer · TBL Tech Nerds",
+    "meta": "United States · Remote · March 2020 – September 2020",
+    "caseStudy": null,
+    "bullets": [
+     "Built 4 full-stack client web applications with Laravel, Vue.js, Bootstrap and MySQL."
+    ],
+    "tags": [
+     "Laravel",
+     "Vue.js",
+     "MySQL"
+    ]
+   }
+  ],
+  "education": null
+ },
+ {
+  "title": "Early career",
+  "intro": null,
+  "roles": [
+   {
+    "title": "Software Engineer · Kaiser-dela Cruz Consulting Inc.",
+    "meta": "Philippines · June 2018 – July 2020",
+    "caseStudy": null,
+    "bullets": [
+     "Maintained and optimized interconnected hospital systems: VB6 modules (Pharmacy Dispensing, Inventory System, CSR Dispensing, Inventory Request) and a C# point-of-sale system.",
+     "Managed MSSQL databases, backups, query optimization and system recovery.",
+     "Served as primary tech support across 5+ hospitals, remotely and onsite."
+    ],
+    "tags": [
+     "VB6",
+     "C#",
+     "MSSQL",
+     "Crystal Reports"
+    ]
+   }
+  ],
+  "education": null
+ },
+ {
+  "title": "Education",
+  "intro": null,
+  "roles": [],
+  "education": "Bachelor of Science in Information Technology · Lorma Colleges, Inc., Philippines · 2018"
+ }
+]
