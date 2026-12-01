@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { projects } from "@/lib/data";
+import { projects, site } from "@/lib/data";
 
-const siteUrl = "https://karlmarxmanzano.com";
+const siteUrl = site.url;
 
 const sitemap = (): MetadataRoute.Sitemap => {
   return [

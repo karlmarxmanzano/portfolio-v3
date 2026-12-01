@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
+import { site } from "@/lib/data";
 
-const siteUrl = "https://karlmarxmanzano.com";
+const siteUrl = site.url;
 
 const robots = (): MetadataRoute.Robots => {
   return {
