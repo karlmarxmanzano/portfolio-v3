@@ -7,7 +7,7 @@ import { Send } from "lucide-react";
 
 const HeroSection = () => {
   return (
-    <section aria-labelledby="hero-title" className="pb-16 pt-14">
+    <section aria-labelledby="hero-title" className="pb-10 pt-14">
       <div className="mb-7 flex items-center gap-[18px]">
         <Portrait />
         <div>

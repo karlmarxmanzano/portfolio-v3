@@ -20,7 +20,7 @@ const Section = ({
         data-slot="section"
         id={id}
         aria-labelledby={titleId}
-        className={cn("py-16 max-[680px]:py-12", className)}
+        className={cn("py-10 max-[680px]:py-8", className)}
         {...props}
       >
         {children}

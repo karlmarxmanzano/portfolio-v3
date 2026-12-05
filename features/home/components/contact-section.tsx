@@ -5,7 +5,7 @@ import { site } from "@/constants/site";
 
 const ContactSection = () => {
   return (
-    <Section id="contact" className="pb-20">
+    <Section id="contact" className="pb-16">
       <SectionHeader>
         <SectionTitle>Contact</SectionTitle>
       </SectionHeader>
