@@ -6,5 +6,5 @@ export const experience = experienceSections as ExperienceSection[];
 export const experiencePage = {
   title: "Experience",
   description:
-    "Full work history of Karl Marx Manzano: EtonHouse International School, Buildovate, Localmicrosites, Winterwind, NRBY and more. Laravel, Vue/Nuxt, AI/LLM integration, .NET Core.",
+    "Full work history of Karl Marx Manzano: EtonHouse International Education Group, Localmicrosites, Buildovate, Winterwind, Nrby and more. Laravel, Vue/Nuxt, AI/LLM integration, .NET Core.",
 };

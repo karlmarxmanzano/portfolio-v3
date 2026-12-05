@@ -3,7 +3,7 @@ import { site } from "@/constants/site";
 
 export const siteTitle = `${site.name} · ${site.role}`;
 export const siteDescription =
-  "Karl Marx Manzano is a Senior Full-Stack Developer with 8+ years building SaaS platforms and AI features with Laravel, Vue and Nuxt. Case studies, work history and contact.";
+  "Karl Marx Manzano is a Senior Full-Stack Developer with 8+ years building multi-tenant SaaS platforms and AI features with Laravel, Vue.js and Nuxt.js. Case studies, work history and contact.";
 
 export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();
 
@@ -53,5 +53,5 @@ export const person = {
   image: absoluteUrl(site.portrait),
   email: `mailto:${site.email}`,
   sameAs: [site.github, site.linkedin],
-  knowsAbout: ["Laravel", "PHP", "Vue.js", "Nuxt.js", "TypeScript", "SaaS", "Multi-tenancy", "Domain-Driven Design", "LLM integration", ".NET Core"],
+  knowsAbout: ["Laravel", "PHP", "Vue.js", "Nuxt.js", "TypeScript", "Multi-tenant SaaS", "Domain-Driven Design", "Clean architecture", "Test-Driven Development", "Microservices", "LLM integration", ".NET Core"],
 };

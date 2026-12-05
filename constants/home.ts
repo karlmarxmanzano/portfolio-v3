@@ -2,7 +2,7 @@
 export const hero = {
   headline: "I build SaaS platforms and AI features with Laravel and Vue.",
   lead:
-    "8+ years building web applications end to end, from database and API design in Laravel to Vue and Nuxt frontends and cloud deployment. I've shipped multi-tenant SaaS platforms and led the backend team that took a construction CRM from a 2-year stall to launch in 8 months.",
+    "8+ years building and scaling multi-tenant SaaS platforms with Laravel, Vue.js and Nuxt.js, using Domain-Driven Design, clean architecture and Test-Driven Development. I deliver RESTful APIs, microservices and production AI features with the OpenAI, Anthropic Claude and Google Gemini APIs, and led the backend team that launched the Buildovate construction CRM within 8 months after a 2-year stall.",
 };
 
 export const aiWork = {
@@ -34,12 +34,21 @@ export const aiWork = {
 
 export const homeExperience = [
   {
-    title: "Senior Vue Developer · EtonHouse International School",
+    title: "Senior Frontend Developer · EtonHouse International Education Group",
     meta: "Singapore · Remote · June 2025 – Present",
     bullets: [
-      "Migrated a large production web application from Vue 2 to Vue 3.",
-      "Refactored and optimized 3 Laravel microservices for data processing and payments using clean architecture.",
-      "Support the .NET Core and EF Core APIs behind the web application and its mobile app.",
+      "Migrated a large production web application from Vue 2 and Vuex to Vue 3 with TypeScript and Pinia.",
+      "Refactored, optimized and built new features for 3 Laravel, Vue.js and Inertia.js microservices for data processing and payments.",
+      "Replaced manual deployments with CI/CD pipelines on GitHub Actions.",
+    ],
+  },
+  {
+    title: "Full-Stack Developer · Localmicrosites.com",
+    meta: "Australia · Remote · October 2024 – June 2025",
+    bullets: [
+      "Rebuilt the platform as a Laravel, Filament, Livewire and Alpine.js CMS serving 30+ clients, with one-click site generation from templates.",
+      "Automated deployment of each generated site over SFTP.",
+      "Automated LocalBusiness and WebPage schema markup, meta tags, Open Graph and Twitter cards on every site.",
     ],
   },
   {
@@ -47,26 +56,17 @@ export const homeExperience = [
     meta: "United States · Remote · March 2024 – March 2025",
     bullets: [
       "Led the 4-person backend team that launched a construction CRM in 8 months after a 2-year stall.",
-      "Applied Domain-Driven Design inside each Laravel microservice.",
-      "Set up the Nuxt.js frontend’s skeleton and coding patterns.",
-    ],
-  },
-  {
-    title: "Full-Stack Developer · Localmicrosites.com",
-    meta: "Australia · Remote · Part-time · October 2024 – June 2025",
-    bullets: [
-      "Rebuilt the platform as a Laravel CMS that generated 30+ local business sites from templates in one click.",
-      "Automated deployment of each generated site over SFTP.",
-      "Automated LocalBusiness and WebPage structured data on every site.",
+      "Applied Domain-Driven Design inside each Laravel microservice and practiced TDD with Pest.",
+      "Set up the Nuxt.js frontend skeleton and coding patterns, with Pinia for state management and Vuetify for the UI.",
     ],
   },
   {
     title: "Full-Stack Developer · Winterwind Inc.",
     meta: "Canada · Remote · May 2021 – January 2022",
     bullets: [
-      "Built 2 multi-tenant and 5+ SaaS applications with Laravel and Vue.",
+      "Built 2 multi-tenant and 5+ SaaS applications with Laravel and Vue.js, using the repository pattern.",
       "Managed AWS infrastructure, deployment and DevOps.",
-      "Mentored developers on code quality and delivery.",
+      "Mentored developers on code quality and delivery through code reviews.",
     ],
   },
 ];
@@ -85,14 +85,16 @@ export const aiWorkDemos = {
 export const stack = {
   note: "The tools, frameworks and platforms I use across the front end, back end, infrastructure and AI.",
   groups: [
-    { name: "Frontend", items: ["JavaScript", "TypeScript", "Vue.js", "Nuxt.js", "Pinia", "Vuex", "Alpine.js", "Livewire", "Tailwind CSS", "SCSS", "Bootstrap", "Vuetify", "shadcn"] },
-    { name: "Backend", items: ["PHP", "Laravel", "C#", ".NET Core", "EF Core", "REST", "GraphQL", "MySQL", "SQL Server", "Supabase", "Firebase"] },
-    { name: "Architecture", items: ["Domain-Driven Design", "Clean architecture", "Multi-tenancy", "Microservices", "Repository pattern"] },
-    { name: "DevOps & Cloud", items: ["AWS", "DigitalOcean", "Docker", "GitHub Actions", "SiteGround", "SFTP deployment"] },
-    { name: "AI & LLMs", items: ["OpenAI", "Anthropic Claude", "Google Gemini", "Laravel AI SDK", "Tool-calling agents", "LLM pipelines"] },
-    { name: "Integrations", items: ["Stripe", "Plaid", "Google SSO", "Gmail API", "Meta APIs", "Sentry"] },
-    { name: "CMS", items: ["Filament", "OctoberCMS", "PyroCMS"] },
-    { name: "Developer Tools", items: ["Git", "GitHub"] },
+    { name: "Back End", items: ["PHP", "Laravel", "Filament", "Livewire", "C#", ".NET Core", "EF Core", "REST APIs", "GraphQL"] },
+    { name: "Front End", items: ["Vue.js", "Nuxt.js", "React", "Next.js", "JavaScript", "TypeScript", "HTML", "CSS", "BEM", "SASS/SCSS", "Tailwind CSS", "Bootstrap", "Vuetify", "shadcn-vue", "Alpine.js", "Inertia.js", "Pinia", "Vuex", "jQuery"] },
+    { name: "Architecture", items: ["Domain-Driven Design", "Clean architecture", "Microservices", "Multi-tenant SaaS", "Repository pattern"] },
+    { name: "Testing", items: ["Test-Driven Development", "Pest", "PHPUnit"] },
+    { name: "Databases", items: ["MySQL", "PostgreSQL", "SQL Server (T-SQL)", "Redis", "Firebase"] },
+    { name: "AI & LLMs", items: ["OpenAI API", "Anthropic Claude API", "Google Gemini API", "Laravel AI SDK", "LLM pipelines"] },
+    { name: "DevOps & Cloud", items: ["Docker", "AWS", "DigitalOcean", "CI/CD", "GitHub Actions", "SiteGround", "cPanel"] },
+    { name: "Integrations", items: ["Stripe", "Plaid", "Google APIs", "Meta APIs", "Sentry"] },
+    { name: "CMS", items: ["OctoberCMS", "PyroCMS"] },
+    { name: "Version Control", items: ["Git", "GitHub", "GitLab"] },
   ],
   learning: "Currently learning: ASP.NET Core and Blazor.",
 };

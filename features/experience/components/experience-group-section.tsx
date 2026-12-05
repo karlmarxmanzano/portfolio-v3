@@ -6,7 +6,7 @@ interface Props {
   group: ExperienceSection
 }
 
-// "Independent contractor" -> "independent-contractor", so each group can be linked to
+// "Early career" -> "early-career", so each group can be linked to
 const slugify = (text: string) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
