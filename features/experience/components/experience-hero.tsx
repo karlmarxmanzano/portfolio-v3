@@ -1,10 +1,9 @@
 import ArrowLink from "@/components/ui/arrow-link";
-import Container from "@/components/ui/container";
 import { site } from "@/constants/site";
 
 const ExperienceHero = () => {
   return (
-    <Container>
+    <>
       <nav aria-label="Breadcrumb" className="pt-8">
         <ArrowLink href="/" kind="back" className="font-mono text-[13px] text-muted-foreground">
           Back to overview
@@ -17,7 +16,7 @@ const ExperienceHero = () => {
           <a href={site.resumePdf} download className="prose-link">Download the resume (PDF)</a>.
         </p>
       </header>
-    </Container>
+    </>
   )
 }
 

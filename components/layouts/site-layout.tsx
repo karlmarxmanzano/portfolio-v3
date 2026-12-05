@@ -11,7 +11,7 @@ const SiteLayout = ({ children }: Props) => {
     <>
       <AppHeader />
       {/* <a className="skip-link" href="#main">Skip to content</a> */}
-      <main id="main">{children}</main>
+      <main id="main" className="mx-auto max-w-site px-6">{children}</main>
       <AppFooter />
     </>
   );

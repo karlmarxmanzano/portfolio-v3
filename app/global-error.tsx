@@ -18,7 +18,7 @@ const GlobalError = ({ error, reset }: Props) => {
       </head>
       <body>
         <Providers>
-          <main id="main">
+          <main id="main" className="mx-auto max-w-site px-6">
             <ErrorPage error={error} reset={reset} />
           </main>
         </Providers>

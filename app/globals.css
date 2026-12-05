@@ -81,6 +81,9 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
 
+  /* Max width shared by every page: generates max-w-site */
+  --container-site: 860px;
+
   /* Self-hosted fonts from @fontsource (imported in layout.tsx) */
   --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;

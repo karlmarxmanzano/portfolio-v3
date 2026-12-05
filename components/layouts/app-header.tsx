@@ -2,14 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { cn } from "@/lib/utils";
 import AppLogo from "./app-logo";
 import ThemeSwitch from "./theme-switch";
 
 const AppHeader = () => {
   const path = usePathname();
   const home = path === "/";
-  const wide = path.startsWith("/case-study/");
   const onExperience = path.startsWith("/experience");
 
   const nav = [
@@ -21,10 +19,7 @@ const AppHeader = () => {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/88 backdrop-blur-md">
-      <div className={cn(
-          "mx-auto flex min-h-16 items-center justify-between gap-4 px-6 max-[680px]:gap-2 max-[680px]:px-4",
-          wide ? "max-w-[960px]" : "max-w-[760px]",
-        )}>
+      <div className="mx-auto flex min-h-16 max-w-site items-center justify-between gap-4 px-6 max-[680px]:gap-2 max-[680px]:px-4">
         <AppLogo />
         <nav aria-label="Main">
           <ul className="m-0 flex list-none items-center gap-1 p-0 max-[680px]:gap-0">

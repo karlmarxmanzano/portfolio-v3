@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Container from "@/components/ui/container";
 import CaseStudyHero from "@/features/case-study/components/case-study-hero";
 import CaseStudyFacts from "@/features/case-study/components/case-study-facts";
 import CaseStudyContent from "@/features/case-study/components/case-study-content";
@@ -77,14 +76,12 @@ const CaseStudyPage = async ({ params }: Props) => {
   return (
     <article>
       <JsonLd data={jsonLd} />
-      <Container wide>
-        <CaseStudyHero project={project} />
-        <div className="mt-12 grid grid-cols-[minmax(0,1fr)_270px] gap-16 [grid-template-areas:'main_aside'] max-[860px]:grid-cols-1 max-[860px]:gap-10 max-[860px]:[grid-template-areas:'aside''main']">
-          <CaseStudyFacts project={project} />
-          <CaseStudyContent project={project} />
-        </div>
-        <NextCaseStudy project={next} />
-      </Container>
+      <CaseStudyHero project={project} />
+      <div className="mt-12 grid grid-cols-[minmax(0,1fr)_240px] gap-12 [grid-template-areas:'main_aside'] max-[860px]:grid-cols-1 max-[860px]:gap-10 max-[860px]:[grid-template-areas:'aside''main']">
+        <CaseStudyFacts project={project} />
+        <CaseStudyContent project={project} />
+      </div>
+      <NextCaseStudy project={next} />
     </article>
   );
 }

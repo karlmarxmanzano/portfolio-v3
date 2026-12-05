@@ -2,17 +2,15 @@
 
 import * as React from "react"
 import { cn } from "@/lib/utils"
-import Container from "@/components/ui/container"
 
 const SectionContext = React.createContext<{ titleId: string } | null>(null)
 
 const Section = ({
   id,
-  wide = false,
   className,
   children,
   ...props
-}: React.ComponentProps<"section"> & { wide?: boolean }) => {
+}: React.ComponentProps<"section">) => {
   const generatedId = React.useId()
   const titleId = id ? `${id}-title` : generatedId
 
@@ -25,7 +23,7 @@ const Section = ({
         className={cn("py-16 max-[680px]:py-12", className)}
         {...props}
       >
-        <Container wide={wide}>{children}</Container>
+        {children}
       </section>
     </SectionContext.Provider>
   )
