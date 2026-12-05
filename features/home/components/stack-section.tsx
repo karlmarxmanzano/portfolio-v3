@@ -12,7 +12,6 @@ const StackSection = () => {
       <dl className="m-0">
         {stack.groups.map((group) => <StackGroup key={group.name} group={group} />)}
       </dl>
-      <p className="mb-0 mt-[18px] text-[15px] text-muted-foreground">{stack.learning}</p>
     </Section>
   )
 }

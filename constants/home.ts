@@ -96,12 +96,11 @@ export const stack = {
     { name: "CMS", items: ["OctoberCMS", "PyroCMS"] },
     { name: "Version Control", items: ["Git", "GitHub", "GitLab"] },
   ],
-  learning: "Currently learning: ASP.NET Core and Blazor.",
 };
 
 export const about = [
   "I started in 2018 maintaining VB6 and C# systems for hospitals, then moved into SaaS in 2020. Most of my work since has been Laravel and Vue/Nuxt for product companies. On recent projects I've been the one setting up the structure and coding standards the rest of the team builds on.",
-  "Lately I've been adding AI features to those products, and I'm learning ASP.NET Core and Blazor on the side.",
+  "Lately I've been adding AI features to those products, and I'm improving my ASP.NET Core and Blazor skills on the side.",
 ];
 
 export const contact = {
