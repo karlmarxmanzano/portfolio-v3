@@ -25,20 +25,20 @@ export const projects: Project[] = [
   },
   {
     slug: "localmicrosites",
-    name: "Localmicrosites",
+    name: "Localmicrosites.com",
     meta: "Australia · 2024–2025",
     before: "Every client site built and uploaded by hand.",
     after: "One click to generate and deploy a site. 30+ sites shipped.",
     cardSummary:
       "An SEO site generator for local businesses. I rebuilt it as a Laravel CMS with editable templates, automated SEO markup and SFTP deployment.",
     cardTags: ["Laravel", "Filament", "Livewire", "Alpine.js", "Schema.org", "SFTP"],
-    liveLabel: "no longer online",
+    liveLabel: "",
     nextLine: "An SEO site generator rebuilt for one-click generation and deployment.",
     screenshot: {
       src: "/projects/localmicrosites.png",
       width: 1911,
       height: 887,
-      alt: "Localmicrosites sign-in page: a dark form with email, password and a red sign-in button, next to a photo of a desk with a laptop showing \"Driving your business\".",
+      alt: "Localmicrosites.com sign-in page: a dark form with email, password and a red sign-in button, next to a photo of a desk with a laptop showing \"Driving your business\".",
     },
     ...cases.localmicrosites,
   },

@@ -52,7 +52,7 @@ export const homeExperience = [
     ],
   },
   {
-    title: "Full-Stack Developer · Localmicrosites",
+    title: "Full-Stack Developer · Localmicrosites.com",
     meta: "Australia · Remote · Part-time · October 2024 – June 2025",
     bullets: [
       "Rebuilt the platform as a Laravel CMS that generated 30+ local business sites from templates in one click.",
