@@ -62,13 +62,12 @@ const ThemeSwitch = () => {
       ref={ref}
       variant="outline"
       size="icon"
-      rounded
       onClick={onClick}
       aria-label="Light mode"
       aria-pressed={light}
       title="Switch between light and dark mode"
       onAnimationEnd={() => setSpin(false)}
-      className="ml-1.5 size-10 bg-transparent text-muted-foreground hover:border-muted-foreground hover:bg-transparent hover:text-foreground dark:bg-transparent dark:hover:bg-transparent max-[680px]:ml-0.5"
+      className="ml-1.5 size-9 rounded-md bg-transparent text-muted-foreground hover:border-muted-foreground hover:bg-transparent hover:text-foreground dark:bg-transparent dark:hover:bg-transparent max-[680px]:ml-0.5"
     >
       {/* Light mode shows the moon (switch to dark); dark mode shows the sun */}
       <Moon aria-hidden="true" className={cn("block dark:hidden", icon)} />

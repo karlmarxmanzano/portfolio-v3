@@ -91,6 +91,11 @@
   --animate-to-top-bounce: to-top-bounce 1.4s cubic-bezier(.28, .84, .42, 1) 3;
   --animate-to-top-arrow: to-top-arrow .6s cubic-bezier(.4, 0, .2, 1);
   --animate-icon-in: icon-in .5s cubic-bezier(.4, 0, .2, 1);
+  --animate-caret: caret 1.1s steps(1) infinite;
+
+  @keyframes caret {
+    50% { opacity: 0; }
+  }
 
   @keyframes to-top-bounce {
     0%   { transform: translateY(0) scale(1, 1); }
