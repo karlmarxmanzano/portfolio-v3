@@ -3,6 +3,7 @@ import { site } from "@/constants/site";
 import ArrowLink from "@/components/ui/arrow-link";
 import Portrait from "./portrait";
 import Button from "@/components/ui/button";
+import { Send } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -14,16 +15,27 @@ const HeroSection = () => {
           <p className="m-0 font-mono text-[13px] text-muted-foreground">{site.role}</p>
         </div>
       </div>
-      <h1 id="hero-title" className="mb-[18px] text-[clamp(30px,5vw,42px)] font-semibold leading-[1.25] tracking-[-0.02em]">
+      <h1
+        id="hero-title"
+        className="mb-6 text-balance text-[clamp(36px,6.5vw,56px)] font-bold leading-[1.08] tracking-[-0.035em]"
+      >
         {hero.headline}
       </h1>
-      <p className="mb-7 max-w-[640px] text-[19px]">{hero.lead}</p>
+      <p className="mb-8 max-w-[600px] text-pretty text-[17px] leading-[1.65] text-foreground/70">
+        {hero.lead}
+      </p>
       <div className="mb-[22px] flex flex-wrap items-center gap-3">
         <Button href={site.resumePdf} target="_blank" size="xl" rounded>
           View resume
         </Button>
-        <Button href={`mailto:${site.email}`} variant="outline" size="xl" rounded>
+        <Button
+          href={`mailto:${site.email}`}
+          variant="ghost"
+          size="xl"
+          className="px-3 hover:bg-transparent hover:text-accent dark:hover:bg-transparent"
+        >
           Email me
+          <Send aria-hidden="true" className="transition-transform duration-200 group-hover/button:-translate-y-[2px] group-hover/button:translate-x-[2px]" />
         </Button>
       </div>
       <ul aria-label="Profiles" className="m-0 flex list-none flex-wrap gap-1 p-0">

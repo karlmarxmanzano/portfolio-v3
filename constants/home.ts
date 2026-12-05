@@ -2,7 +2,7 @@
 export const hero = {
   headline: "I build SaaS platforms and AI features with Laravel and Vue.",
   lead:
-    "8+ years building and scaling multi-tenant SaaS platforms with Laravel, Vue.js and Nuxt.js, using Domain-Driven Design, clean architecture and Test-Driven Development. I deliver RESTful APIs, microservices and production AI features with the OpenAI, Anthropic Claude and Google Gemini APIs, and led the backend team that launched the Buildovate construction CRM within 8 months after a 2-year stall.",
+    "8+ years building web applications end to end, from database and API design in Laravel to Vue and Nuxt frontends and cloud deployment. I've shipped multi-tenant SaaS platforms and led the backend team that took a construction CRM from a 2-year stall to launch in 8 months.",
 };
 
 export const aiWork = {
