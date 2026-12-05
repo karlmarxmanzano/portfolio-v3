@@ -71,6 +71,17 @@ export const homeExperience = [
   },
 ];
 
+// Sample data for the illustrative demos on the AI work cards.
+export const aiWorkDemos = {
+  listings: [
+    { name: "Saturday Night Market", km: "1.2 km", tag: "Food", match: true },
+    { name: "Riverside Food Fair", km: "3.4 km", tag: "Food", match: true },
+    { name: "Makers Pop-up", km: "0.8 km", tag: "Crafts", match: false },
+    { name: "Vintage Weekend", km: "2.1 km", tag: "Fashion", match: false },
+  ],
+  siteGenPalette: ["#264653", "#2A9D8F", "#E9C46A"],
+};
+
 export const stack = {
   note: "The tools, frameworks and platforms I use across the front end, back end, infrastructure and AI.",
   groups: [

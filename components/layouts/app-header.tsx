@@ -2,20 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { navItems } from "@/constants/navigation";
 import AppLogo from "./app-logo";
 import ThemeSwitch from "./theme-switch";
 
 const AppHeader = () => {
   const path = usePathname();
   const home = path === "/";
-  const onExperience = path.startsWith("/experience");
-
-  const nav = [
-    { label: "Work", href: "/#work", cls: "" },
-    { label: "Experience", href: home ? "#experience" : "/experience", cls: "max-[480px]:hidden", current: onExperience },
-    { label: "Stack", href: "/#stack", cls: "max-[680px]:hidden" },
-    { label: "Contact", href: "/#contact", cls: "" },
-  ];
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/88 backdrop-blur-md">
@@ -23,11 +16,11 @@ const AppHeader = () => {
         <AppLogo />
         <nav aria-label="Main">
           <ul className="m-0 flex list-none items-center gap-1 p-0 max-[680px]:gap-0">
-            {nav.map((n) => (
-              <li key={n.label} className={n.cls}>
+            {navItems.map((n) => (
+              <li key={n.label} className={n.className}>
                 <Link
-                  href={n.href}
-                  aria-current={n.current ? "page" : undefined}
+                  href={home && n.homeHref ? n.homeHref : n.href}
+                  aria-current={!n.href.includes("#") && path.startsWith(n.href) ? "page" : undefined}
                   className="inline-flex min-h-11 items-center px-2.5 font-mono text-[13px] tracking-[.04em] text-muted-foreground transition-colors hover:text-foreground aria-[current=page]:text-foreground max-[680px]:px-[7px] max-[680px]:text-[12.5px] max-[680px]:tracking-normal"
                 >
                   {n.label}

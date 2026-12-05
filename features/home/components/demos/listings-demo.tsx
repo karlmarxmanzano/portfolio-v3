@@ -1,12 +1,6 @@
 import { cn } from "@/lib/utils";
+import { aiWorkDemos } from "@/constants/home";
 import DemoFrame, { DemoArrow, DemoInput } from "./demo-frame";
-
-const listings = [
-  { name: "Saturday Night Market", km: "1.2 km", tag: "Food", match: true },
-  { name: "Riverside Food Fair", km: "3.4 km", tag: "Food", match: true },
-  { name: "Makers Pop-up", km: "0.8 km", tag: "Crafts", match: false },
-  { name: "Vintage Weekend", km: "2.1 km", tag: "Fashion", match: false },
-];
 
 const ListingsDemo = () => {
   return (
@@ -17,7 +11,7 @@ const ListingsDemo = () => {
       </DemoInput>
       <DemoArrow />
       <ol className="m-0 grid list-none gap-1.5 p-0">
-        {listings.map((l) => (
+        {aiWorkDemos.listings.map((l) => (
           <li
             key={l.name}
             className={cn(

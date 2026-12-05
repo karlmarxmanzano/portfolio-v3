@@ -1,13 +1,12 @@
+import { aiWorkDemos } from "@/constants/home";
 import DemoFrame, { DemoArrow, DemoInput } from "./demo-frame";
-
-const palette = ["#264653", "#2A9D8F", "#E9C46A"];
 
 const SiteGenDemo = () => {
   return (
     <DemoFrame>
       <DemoInput className="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-foreground">
         <span role="img" aria-label="Color palette" className="inline-flex gap-1">
-          {palette.map((c) => (
+          {aiWorkDemos.siteGenPalette.map((c) => (
             <i key={c} className="inline-block size-4 rounded-full border border-border" style={{ background: c }} />
           ))}
         </span>
