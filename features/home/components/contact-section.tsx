@@ -17,7 +17,7 @@ const ContactSection = () => {
       <div className="flex flex-wrap items-center gap-3">
         <Button href={`mailto:${site.email}`} size="xl" rounded>Email me</Button>
         <Button href={site.linkedin} variant="outline" size="xl" rounded>LinkedIn</Button>
-        <Button href={site.resumePdf} download variant="outline" size="xl" rounded>Resume (PDF)</Button>
+        <Button href={site.resumePdf} target="_blank" variant="outline" size="xl" rounded>Resume</Button>
       </div>
     </Section>
   )

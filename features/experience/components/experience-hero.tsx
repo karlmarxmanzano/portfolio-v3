@@ -13,7 +13,7 @@ const ExperienceHero = () => {
         <h1 className="mb-3.5 text-[clamp(30px,5vw,42px)] font-semibold leading-[1.25] tracking-[-0.02em]">Experience</h1>
         <p className="text-[19px]">
           8+ years building web applications, from hospital systems in VB6 and C# to multi-tenant SaaS and AI features.{" "}
-          <a href={site.resumePdf} download className="prose-link">Download the resume (PDF)</a>.
+          <a href={site.resumePdf} target="_blank" className="prose-link">View the resume (PDF)</a>.
         </p>
       </header>
     </>

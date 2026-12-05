@@ -6,6 +6,6 @@ export const site = {
   email: "karlmarxmanzano@gmail.com",
   github: "https://github.com/karlmarxmanzano",
   linkedin: "https://www.linkedin.com/in/karl-marx-manzano",
-  resumePdf: "/resume.pdf",
+  resumePdf: "/Karl-Marx-Manzano-Resume.pdf",
   portrait: "/portrait.jpg",
 };

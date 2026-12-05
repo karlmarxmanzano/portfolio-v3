@@ -55,13 +55,13 @@ type ButtonAsLink = React.ComponentProps<"a"> & ButtonVariantProps & { href: str
 /**
  * Renders a Base UI button, or a real link when `href` is given, so links keep
  * link semantics (no role="button") while sharing the button styles.
- * Internal hrefs use next/link; external, mailto and download links use <a>.
+ * Internal hrefs use next/link; external, mailto, download and static file links (e.g. .pdf) use <a>.
  */
 const Button = (props: ButtonAsButton | ButtonAsLink) => {
   if (props.href !== undefined) {
     const { className, variant, size, rounded, href, ...rest } = props
     const classes = cn(buttonVariants({ variant, size, rounded, className }))
-    const external = /^(https?:|mailto:|tel:)/.test(href) || rest.download !== undefined
+    const external = /^(https?:|mailto:|tel:)/.test(href) || /\.\w+$/.test(href) || rest.download !== undefined
 
     if (external) {
       return (

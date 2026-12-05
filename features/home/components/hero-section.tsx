@@ -19,8 +19,8 @@ const HeroSection = () => {
       </h1>
       <p className="mb-7 max-w-[640px] text-[19px]">{hero.lead}</p>
       <div className="mb-[22px] flex flex-wrap items-center gap-3">
-        <Button href={site.resumePdf} download size="xl" rounded>
-          Download resume (PDF)
+        <Button href={site.resumePdf} target="_blank" size="xl" rounded>
+          View resume
         </Button>
         <Button href={`mailto:${site.email}`} variant="outline" size="xl" rounded>
           Email me
