@@ -1,6 +1,6 @@
-import ArrowLink from "@/components/ui/arrow-link";
 import { Pills } from "@/components/ui/pill";
 import type { Project } from "@/types/project";
+import CaseStudyLiveUrl from "./case-study-live-url";
 
 interface Props {
   project: Project
@@ -21,12 +21,10 @@ const CaseStudyFacts = ({ project }: Props) => {
         <h2 className="mb-2.5 text-[13px] font-medium text-muted-foreground">Stack</h2>
         <Pills items={project.stack} className="m-0" />
       </div>
-      <div className="mt-[30px]">
-        <h2 className="mb-2.5 text-[13px] font-medium text-muted-foreground">Live site</h2>
-        <p className="m-0 text-[15px]">
-          {project.liveUrl ? <ArrowLink href={project.liveUrl} kind="external">{project.liveLabel}</ArrowLink> : project.liveLabel}
-        </p>
-      </div>
+
+      {project.liveLabel && (
+        <CaseStudyLiveUrl url={project.liveUrl} label={project.liveLabel} />
+      )}
     </aside>
   )
 }
